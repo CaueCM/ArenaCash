@@ -358,8 +358,8 @@
    ========================================================= */
 
 .site-footer { background: var(--pa-black); color: var(--pa-gray-400); padding: var(--s-16) 0 var(--s-10); font-size: var(--text-sm); }
-.site-footer a { color: var(--pa-gray-300); }
-.site-footer a:hover { color: var(--pa-white); }
+.site-footer a { color: var(--pa-gray-200); }
+.site-footer a:hover { color: var(--pa-white); border-bottom-color: var(--pa-red); }
 
 .footer-top {
   display: grid;
