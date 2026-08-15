@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Simulador de investimento — ArenaCash</title>
+<meta name="description" content="Simulador fictício da ArenaCash: informe idade, salário e perfil e veja qual produto o algoritmo indica."/>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="colors_and_type.css" rel="stylesheet"/>
+<link href="styles.css" rel="stylesheet"/>
+</head>
+<body>
+
+<div class="fiction-bar">
+  <strong>Site fictício.</strong> A ArenaCash não existe — é uma empresa de mentira criada pela Product Arena
+  para servir de exemplo em cursos. Nada aqui é oferta ou recomendação de investimento.
+</div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">ARENA<span class="brand-mark-accent">CASH</span></span>
+    </a>
+    <nav class="top-nav">
+      <a href="index.html#produtos">Produtos</a>
+      <a href="index.html#tecnologia">Tecnologia</a>
+      <a href="index.html#seguranca">Segurança</a>
+      <a href="simulador.html">Simulador</a>
+    </nav>
+    <a class="btn btn--primary btn--sm" href="index.html#abrir-conta">Abrir conta</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="sim-hero">
+  <div class="container">
+    <span class="pa-eyebrow pa-eyebrow--red">S I M U L A D O R</span>
+    <h1>Qual investimento combina <span class="accent">com você?</span></h1>
+    <p class="sim-hero-sub">
+      Três perguntas. O nosso motor cruza o seu horizonte de tempo com o risco que você aceita correr e
+      indica um produto da mesa — explicando o porquê, não só o resultado.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container sim-grid">
+
+    <form class="sim-form" id="form-simulador" novalidate>
+      <h2>Seus dados</h2>
+
+      <label class="campo" for="idade">
+        <span class="campo-label">Sua idade</span>
+        <input id="idade" name="idade" type="number" min="18" max="100" value="32" required/>
+        <span class="campo-ajuda">Define o seu horizonte de investimento</span>
+      </label>
+
+      <label class="campo" for="salario">
+        <span class="campo-label">Salário mensal (R$)</span>
+        <input id="salario" name="salario" type="number" min="0" step="100" value="6000" required/>
+        <span class="campo-ajuda">Usamos 15% dele como aporte sugerido</span>
+      </label>
+
+      <label class="campo" for="perfil">
+        <span class="campo-label">Perfil de investidor</span>
+        <select id="perfil" name="perfil" required>
+          <option value="conservador">Conservador — não quero perder dinheiro</option>
+          <option value="moderado" selected>Moderado — aceito oscilar um pouco</option>
+          <option value="arrojado">Arrojado — aceito risco por retorno</option>
+        </select>
+        <span class="campo-ajuda">Define quanto risco você tolera</span>
+      </label>
+
+      <button class="btn btn--primary btn--lg" type="submit">Ver minha indicação</button>
+    </form>
+
+    <div class="sim-resultado" id="resultado" hidden></div>
+
+  </div>
+</section>
+
+<section class="section section--dark">
+  <div class="container">
+    <div class="section-head">
+      <span class="pa-eyebrow pa-eyebrow--red">T R A N S P A R Ê N C I A</span>
+      <h2>O algoritmo é aberto</h2>
+      <p class="pa-lead">Toda decisão que o simulador toma está num único arquivo, que qualquer pessoa pode
+      ler. Não tem caixa-preta: se a indicação te surpreender, dá pra ir lá conferir por quê.</p>
+    </div>
+    <div class="two-col">
+      <div class="pill-card" style="background: var(--pa-gray-900); border-color: var(--pa-gray-800);">
+        <h4 style="color: var(--pa-white)">Como ele decide</h4>
+        <p style="color: var(--pa-gray-300)">A idade vira pontos de <strong>horizonte</strong> (1 a 3). O
+        perfil vira pontos de <strong>risco</strong> (1 a 3). A soma, de 2 a 6, escolhe o produto — com duas
+        regras de aporte que podem passar por cima do resultado.</p>
+      </div>
+      <div class="pill-card" style="background: var(--pa-gray-900); border-color: var(--pa-gray-800);">
+        <h4 style="color: var(--pa-white)">Onde ler</h4>
+        <p style="color: var(--pa-gray-300)">Está em <code>simulador.js</code>, no nosso repositório
+        público.<br/>
+        <a href="https://github.com/CaueCM/ArenaCash/blob/main/simulador.js" rel="noopener" target="_blank">Ver o código no GitHub →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-disclaimer" style="border-top: 0; padding-top: 0;">
+      <p><strong>Aviso: esta empresa não existe.</strong> A ArenaCash é uma companhia fictícia criada pela
+      <a href="https://productarena.com.br" rel="noopener" target="_blank">Product Arena</a> para servir de
+      cenário em cursos. Os produtos, as taxas e a lógica deste simulador são inventados.</p>
+      <p>Nada aqui constitui oferta, recomendação ou consultoria de investimento. Nenhum dado que você
+      digitar é enviado para lugar nenhum — a conta acontece inteira no seu navegador.</p>
+    </div>
+    <div class="footer-bottom">
+      <span>ArenaCash · empresa fictícia da Product Arena</span>
+      <span><a href="https://github.com/CaueCM/ArenaCash" rel="noopener" target="_blank">código no GitHub</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="simulador.js"></script>
+</body>
+</html>

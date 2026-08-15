@@ -29,10 +29,23 @@ python3 -m http.server 4322
 ```
 ArenaCash/
 ├── index.html            ← a landing institucional
+├── simulador.html        ← o simulador de indicação de investimento
+├── simulador.js          ← o algoritmo que decide a indicação
 ├── styles.css            ← componentes do site
 ├── colors_and_type.css   ← tokens do Design System da Product Arena
+├── favicon.svg
 └── fonts/                ← Archivo, Inter e JetBrains Mono
 ```
+
+## O simulador e o `simulador.js`
+
+O [simulador](https://cauecm.github.io/ArenaCash/simulador.html) recebe idade, salário e perfil de
+investidor e indica um produto da mesa. A lógica inteira vive em
+[`simulador.js`](simulador.js), num arquivo só, comentado em português.
+
+Ele é material de exercício: os alunos leem esse arquivo para descobrir **por que** o simulador indicou
+o que indicou — inclusive nos casos em que o resultado surpreende. Duas regras de aporte têm precedência
+sobre a pontuação de risco, e é justamente aí que mora a parte interessante.
 
 ## Identidade visual
 
