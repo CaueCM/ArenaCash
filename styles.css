@@ -303,11 +303,11 @@
 .bignum-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: var(--s-8);
+  gap: var(--s-10);
 }
 @media (max-width: 860px) { .bignum-grid { grid-template-columns: 1fr; gap: var(--s-6); } }
 
-.bignum { border-top: 3px solid var(--pa-red); padding-top: var(--s-5); }
+.bignum { border-top: 3px solid var(--pa-red); padding-top: var(--s-6); }
 .bignum-value {
   font-family: var(--font-display);
   font-weight: var(--fw-black);
