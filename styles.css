@@ -407,6 +407,17 @@
    RESPONSIVO — topbar
    ========================================================= */
 
+@media (max-width: 560px) {
+  /* No celular o hero ocupa quase duas telas — encurta o respiro e o título */
+  .hero { padding: var(--s-12) 0 var(--s-10); }
+  .hero h1 { font-size: clamp(32px, 9vw, 44px); }
+  .hero-sub { font-size: var(--text-md); margin-bottom: var(--s-6); }
+  .hero-cta { margin-bottom: var(--s-8); }
+  .hero-cta .btn { width: 100%; }
+  .section { padding: var(--s-12) 0; }
+  .section-head { margin-bottom: var(--s-8); }
+}
+
 @media (max-width: 760px) {
   .topbar-inner { flex-wrap: wrap; gap: var(--s-3); }
   .top-nav {
