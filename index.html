@@ -3,332 +3,39 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>ArenaCash — Investimentos movidos a tecnologia</title>
-<meta name="description" content="ArenaCash é uma empresa fictícia de investimentos e tecnologia, criada pela Product Arena para uso didático em cursos."/>
-<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
-<meta property="og:title" content="ArenaCash — Investimentos movidos a tecnologia"/>
-<meta property="og:description" content="Empresa fictícia de investimentos e tecnologia, criada pela Product Arena como material de curso."/>
-<meta property="og:type" content="website"/>
-<meta property="og:url" content="https://product-arena.github.io/arena-cash/"/>
-<meta name="twitter:card" content="summary"/>
-<link href="colors_and_type.css" rel="stylesheet"/>
-<link href="styles.css" rel="stylesheet"/>
+<title>A ArenaCash mudou de casa</title>
+<meta name="description" content="O repositório de exemplo da ArenaCash agora vive na organização Product Arena."/>
+<link rel="canonical" href="https://product-arena.github.io/arena-cash/"/>
+<meta http-equiv="refresh" content="0; url=https://product-arena.github.io/arena-cash/"/>
+<style>
+  :root { color-scheme: light; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: #0A0A0A; color: #FAFAFA; padding: 24px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  main { max-width: 34rem; }
+  h1 { font-size: clamp(24px, 4vw, 34px); line-height: 1.2; margin: 0 0 16px; }
+  p { color: #D4D4D4; margin: 0 0 16px; }
+  a.botao {
+    display: inline-block; margin-top: 8px; padding: 14px 22px; border-radius: 999px;
+    background: #FF494C; color: #FFFFFF; font-weight: 700; text-decoration: none;
+  }
+  a { color: #FF494C; }
+  .nota { font-size: 14px; color: #A3A3A3; margin-top: 32px; }
+</style>
 </head>
 <body>
-
-<!-- Faixa fixa: este site não é de uma empresa real -->
-<div class="fiction-bar">
-  <strong>Site fictício.</strong> A ArenaCash não existe — é uma empresa de mentira criada pela Product Arena
-  para servir de exemplo em cursos. Nada aqui é oferta de investimento.
-</div>
-
-<header class="topbar">
-  <div class="topbar-inner">
-    <a class="brand" href="#top">
-      <span class="brand-mark">ARENA<span class="brand-mark-accent">CASH</span></span>
-    </a>
-    <nav class="top-nav">
-      <a href="#produtos">Produtos</a>
-      <a href="simulador.html">Simulador</a>
-      <a href="#tecnologia">Tecnologia</a>
-      <a href="#seguranca">Segurança</a>
-      <a href="#empresa">A empresa</a>
-    </nav>
-    <a class="btn btn--primary btn--sm" href="#abrir-conta">Abrir conta</a>
-  </div>
-</header>
-
-<main id="top">
-
-<!-- ============================ HERO ============================ -->
-<section class="hero">
-  <div class="hero-inner">
-    <div class="hero-content">
-      <span class="pa-eyebrow pa-eyebrow--red">I N V E S T I M E N T O S &nbsp; · &nbsp; T E C N O L O G I A</span>
-      <h1>Seu dinheiro trabalhando na <span class="accent">velocidade da máquina.</span></h1>
-      <p class="hero-sub">
-        A ArenaCash junta mesa de investimentos e engenharia num time só. Nossos modelos leem o mercado
-        em tempo real, reequilibram sua carteira sozinhos e explicam cada decisão em português — não em
-        jargão de banco.
-      </p>
-      <div class="hero-cta">
-        <a class="btn btn--primary btn--lg" href="simulador.html">Descobrir meu investimento</a>
-        <a class="btn btn--ghost btn--lg" href="#produtos">Ver produtos →</a>
-      </div>
-      <div class="hero-stats-grid">
-        <div class="hero-stat"><span class="num">R$ 4,2 bi</span><span class="label">sob custódia</span></div>
-        <div class="hero-stat"><span class="num">380 mil</span><span class="label">investidores</span></div>
-        <div class="hero-stat"><span class="num">11 ms</span><span class="label">latência média de ordem</span></div>
-        <div class="hero-stat"><span class="num">99,98%</span><span class="label">disponibilidade em 2025</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================ MANIFESTO ============================ -->
-<section class="section section--dark" id="empresa">
-  <div class="container">
-    <div class="section-head">
-      <span class="pa-eyebrow pa-eyebrow--red">Q U E M &nbsp; S O M O S</span>
-      <h2>Uma corretora que se comporta como empresa de software.</h2>
-      <p class="pa-lead">Fundada em 2019 por um time que veio metade do mercado financeiro e metade de
-      engenharia, a ArenaCash nasceu de uma incomodação simples: investir bem não deveria depender de você
-      ter tempo, acesso ou um gerente que atenda o telefone.</p>
-    </div>
-
-    <div class="approach-grid">
-      <div class="approach-card">
-        <span class="num">01</span>
-        <h3>Decisão explicada, sempre</h3>
-        <p>Todo rebalanceamento que nossos modelos fazem vem com um cartão explicando o porquê, em linguagem
-        normal. Se a gente não consegue explicar, a gente não executa.</p>
-      </div>
-      <div class="approach-card">
-        <span class="num">02</span>
-        <h3>Taxa que cabe na conta</h3>
-        <p>Zero de corretagem em renda variável e 0,3% ao ano de gestão nas carteiras automatizadas. Sem
-        taxa de performance escondida, sem rebate de fundo que você não vê.</p>
-      </div>
-      <div class="approach-card">
-        <span class="num">03</span>
-        <h3>Engenharia é área-fim</h3>
-        <p>Metade do quadro é time técnico. Nossa mesa e nossa plataforma são construídas pelas mesmas
-        pessoas — o que a gente promete no app é o que roda na infraestrutura.</p>
-      </div>
-      <div class="approach-card">
-        <span class="num">04</span>
-        <h3>Dinheiro do cliente é intocável</h3>
-        <p>Custódia segregada, conciliação diária e auditoria externa trimestral. Seu patrimônio não passa
-        pelo balanço da ArenaCash em momento nenhum.</p>
-      </div>
-    </div>
-
-    <p class="pull-quote">"A gente não vende sorte. Vende processo — rodando 24 horas por dia,
-    auditável linha a linha."</p>
-  </div>
-</section>
-
-<!-- ============================ PRODUTOS ============================ -->
-<section class="section" id="produtos">
-  <div class="container">
-    <div class="section-head">
-      <span class="pa-eyebrow pa-eyebrow--red">O &nbsp; Q U E &nbsp; O F E R E C E M O S</span>
-      <h2>Quatro jeitos de fazer seu dinheiro render</h2>
-      <p>Do totalmente automático ao totalmente na sua mão. Você escolhe quanta rédea quer segurar.</p>
-    </div>
-
-    <div class="product-grid">
-      <article class="product-card">
-        <span class="product-tag">Carteiras</span>
-        <h3>ArenaCash Auto</h3>
-        <p>Você responde seis perguntas, a gente monta e mantém uma carteira diversificada no seu perfil.
-        Rebalanceamento automático sempre que o mercado sai da rota.</p>
-        <ul class="product-specs">
-          <li><span>Aplicação mínima</span><strong>R$ 100</strong></li>
-          <li><span>Taxa de gestão</span><strong>0,3% a.a.</strong></li>
-          <li><span>Resgate</span><strong>D+1</strong></li>
-        </ul>
-      </article>
-
-      <article class="product-card">
-        <span class="product-tag">Renda fixa</span>
-        <h3>Caixa Diário</h3>
-        <p>A reserva de emergência que rende todo dia útil e sai na hora que você precisar. Liquidez
-        imediata até R$ 50 mil por dia, sem carência.</p>
-        <ul class="product-specs">
-          <li><span>Rendimento</span><strong>107% do CDI</strong></li>
-          <li><span>Liquidez</span><strong>Imediata</strong></li>
-          <li><span>Taxa</span><strong>Zero</strong></li>
-        </ul>
-      </article>
-
-      <article class="product-card">
-        <span class="product-tag">Renda variável</span>
-        <h3>Mesa Aberta</h3>
-        <p>Home broker completo, com book em tempo real, ordens condicionais e execução direta nos nossos
-        servidores dentro da B3. Pra quem opera com a própria tese.</p>
-        <ul class="product-specs">
-          <li><span>Corretagem</span><strong>R$ 0,00</strong></li>
-          <li><span>Latência média</span><strong>11 ms</strong></li>
-          <li><span>Mercados</span><strong>Ações, FIIs, BDRs</strong></li>
-        </ul>
-      </article>
-
-      <article class="product-card product-card--highlight">
-        <span class="product-tag">Novo</span>
-        <h3>Arena Quant</h3>
-        <p>Estratégias sistemáticas que antes só existiam em fundo fechado, agora a partir de R$ 5 mil.
-        Você acompanha cada posição aberta e o racional do modelo em tempo real.</p>
-        <ul class="product-specs">
-          <li><span>Aplicação mínima</span><strong>R$ 5.000</strong></li>
-          <li><span>Estratégias</span><strong>7 disponíveis</strong></li>
-          <li><span>Transparência</span><strong>Posição aberta</strong></li>
-        </ul>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============================ TECNOLOGIA ============================ -->
-<section class="section section--muted" id="tecnologia">
-  <div class="container">
-    <div class="section-head">
-      <span class="pa-eyebrow pa-eyebrow--red">T E C N O L O G I A</span>
-      <h2>O que roda por baixo</h2>
-      <p>A parte que a maioria das corretoras terceiriza é justamente a que a gente faz em casa.</p>
-    </div>
-
-    <div class="tech-grid">
-      <div class="tech-item">
-        <span class="tech-num">11 ms</span>
-        <h4>Motor de ordens próprio</h4>
-        <p>Nosso roteador fica colocado dentro do data center da B3. Da sua confirmação até o registro da
-        ordem são 11 milissegundos na mediana.</p>
-      </div>
-      <div class="tech-item">
-        <span class="tech-num">1,4 M</span>
-        <h4>Eventos por segundo</h4>
-        <p>A malha que processa cotação, risco e posição digere 1,4 milhão de eventos por segundo em dia de
-        pregão movimentado — sem fila.</p>
-      </div>
-      <div class="tech-item">
-        <span class="tech-num">24/7</span>
-        <h4>Risco em tempo real</h4>
-        <p>Enquadramento, margem e exposição recalculados a cada tick. Se uma carteira sai do mandato, o
-        sistema avisa antes de o prejuízo virar notícia.</p>
-      </div>
-      <div class="tech-item">
-        <span class="tech-num">99,98%</span>
-        <h4>Disponibilidade</h4>
-        <p>Infraestrutura em três zonas independentes, com failover automático testado toda semana em
-        exercício de caos.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================ SEGURANÇA ============================ -->
-<section class="section section--dark" id="seguranca">
-  <div class="container">
-    <div class="section-head">
-      <span class="pa-eyebrow pa-eyebrow--red">S E G U R A N Ç A</span>
-      <h2>Seu patrimônio não passa pelo nosso caixa</h2>
-      <p class="pa-lead">Custódia segregada quer dizer que o seu dinheiro fica registrado no seu nome, em
-      conta apartada. Se a ArenaCash fechasse amanhã, seu patrimônio continuaria seu.</p>
-    </div>
-
-    <div class="trust-grid">
-      <div class="trust-item">
-        <h4>Custódia segregada</h4>
-        <p>Ativos registrados na B3 em nome de cada investidor, fora do balanço da corretora.</p>
-      </div>
-      <div class="trust-item">
-        <h4>Conciliação diária</h4>
-        <p>Toda posição é batida contra a custódia central no fechamento de cada pregão.</p>
-      </div>
-      <div class="trust-item">
-        <h4>Auditoria trimestral</h4>
-        <p>Auditor externo independente revisa controles, custódia e demonstrações a cada trimestre.</p>
-      </div>
-      <div class="trust-item">
-        <h4>Criptografia ponta a ponta</h4>
-        <p>Dados em trânsito e em repouso cifrados, com chaves rotacionadas automaticamente.</p>
-      </div>
-      <div class="trust-item">
-        <h4>Autenticação em 2 fatores</h4>
-        <p>Obrigatória para movimentação. Biometria no app, chave física para contas acima de R$ 1 milhão.</p>
-      </div>
-      <div class="trust-item">
-        <h4>Bug bounty aberto</h4>
-        <p>Programa público de recompensa por vulnerabilidade, com pagamento de até R$ 120 mil por achado.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================ NÚMEROS ============================ -->
-<section class="section" id="numeros">
-  <div class="container">
-    <div class="section-head">
-      <span class="pa-eyebrow pa-eyebrow--red">A &nbsp; A R E N A C A S H &nbsp; H O J E</span>
-      <h2>Onde a gente chegou</h2>
-    </div>
-    <div class="bignum-grid">
-      <div class="bignum">
-        <span class="bignum-value">380 mil</span>
-        <span class="bignum-label">investidores ativos</span>
-        <p>Crescimento de 62% em relação ao ano anterior, sem campanha de indicação paga.</p>
-      </div>
-      <div class="bignum">
-        <span class="bignum-value">R$ 4,2 bi</span>
-        <span class="bignum-label">sob custódia</span>
-        <p>Distribuídos entre renda fixa, carteiras automatizadas e posições próprias dos clientes.</p>
-      </div>
-      <div class="bignum">
-        <span class="bignum-value">218</span>
-        <span class="bignum-label">pessoas no time</span>
-        <p>Sendo 104 em engenharia, dados e segurança da informação.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================ CTA ============================ -->
-<section class="cta-band" id="abrir-conta">
-  <div class="container">
-    <h2>Abrir conta leva 3 minutos.</h2>
-    <p>Sem taxa de abertura, sem saldo mínimo e sem gerente ligando na hora do almoço.</p>
-    <div class="cta-actions">
-      <a class="btn btn--primary btn--lg" href="#abrir-conta">Começar agora</a>
-      <a class="btn btn--ghost btn--lg" href="#produtos">Comparar produtos</a>
-    </div>
-    <p class="cta-note">Este botão não faz nada — é um site de exemplo.</p>
-  </div>
-</section>
-
+<main>
+  <h1>A ArenaCash mudou de casa.</h1>
+  <p>Este material de exemplo agora vive na organização <strong>Product Arena</strong>. Você está sendo
+  levado pro endereço novo. Se nada acontecer em alguns segundos:</p>
+  <p><a class="botao" href="https://product-arena.github.io/arena-cash/">Ir pro site novo →</a></p>
+  <p>O código está em <a href="https://github.com/Product-Arena/arena-cash">github.com/Product-Arena/arena-cash</a>.</p>
+  <p class="nota"><strong>Empresa fictícia.</strong> A ArenaCash não existe: foi inventada pela Product Arena
+  para servir de cenário em cursos. Nada aqui é oferta, recomendação ou consultoria de investimento.</p>
 </main>
-
-<!-- ============================ FOOTER ============================ -->
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <span class="brand-mark">ARENA<span class="brand-mark-accent">CASH</span></span>
-        <p>Investimentos movidos a tecnologia.</p>
-      </div>
-      <div class="footer-cols">
-        <div>
-          <h5>Produtos</h5>
-          <a href="#produtos">ArenaCash Auto</a>
-          <a href="#produtos">Caixa Diário</a>
-          <a href="#produtos">Mesa Aberta</a>
-          <a href="#produtos">Arena Quant</a>
-        </div>
-        <div>
-          <h5>Empresa</h5>
-          <a href="#empresa">Quem somos</a>
-          <a href="#tecnologia">Tecnologia</a>
-          <a href="#seguranca">Segurança</a>
-          <a href="#numeros">Números</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="footer-disclaimer">
-      <p><strong>Aviso: esta empresa não existe.</strong> A ArenaCash é uma companhia fictícia criada pela
-      <a href="https://productarena.com.br" rel="noopener" target="_blank">Product Arena</a> para servir de
-      cenário em cursos de produto e tecnologia. Nomes, números, produtos e resultados desta página são
-      inventados.</p>
-      <p>Nada aqui constitui oferta, recomendação ou consultoria de investimento. Nenhum dado é coletado e
-      nenhum botão desta página executa qualquer operação financeira.</p>
-    </div>
-
-    <div class="footer-bottom">
-      <span>ArenaCash · empresa fictícia da Product Arena</span>
-      <span>Material didático · <a href="https://github.com/Product-Arena/arena-cash" rel="noopener" target="_blank">código no GitHub</a></span>
-    </div>
-  </div>
-</footer>
-
+<script>location.replace("https://product-arena.github.io/arena-cash/");</script>
 </body>
 </html>
