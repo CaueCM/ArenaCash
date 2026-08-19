@@ -9,12 +9,12 @@ Site institucional da **ArenaCash** — uma empresa de investimentos e tecnologi
 
 ## Para que serve este repositório
 
-É o material de exemplo do curso **GitHub para Prototipação**, da Product Arena. Os alunos usam este
-repositório para:
+É o material de exemplo do curso **GitHub para não desenvolvedores**, da Product Arena. Os alunos usam
+este repositório para:
 
 - explorar um repositório de verdade, com histórico, branches e Pull Requests (Dia 1)
-- clonar pelo GitHub Desktop e comparar a pasta local com a versão na nuvem (Dia 1)
-- ver um site publicado no GitHub Pages antes de publicar o próprio (Dia 1 e 2)
+- ler o `simulador.js` e descobrir por que o algoritmo indicou o que indicou (Dia 1)
+- ver um site publicado no GitHub Pages antes de publicar o próprio (Dia 1)
 
 ## Como rodar localmente
 
@@ -27,7 +27,7 @@ python3 -m http.server 4322
 ## Estrutura
 
 ```
-ArenaCash/
+arena-cash/
 ├── index.html            ← a landing institucional
 ├── simulador.html        ← o simulador de indicação de investimento
 ├── simulador.js          ← o algoritmo que decide a indicação
@@ -39,7 +39,7 @@ ArenaCash/
 
 ## O simulador e o `simulador.js`
 
-O [simulador](https://cauecm.github.io/ArenaCash/simulador.html) recebe idade, salário e perfil de
+O [simulador](https://product-arena.github.io/arena-cash/simulador.html) recebe idade, salário e perfil de
 investidor e indica um produto da mesa. A lógica inteira vive em
 [`simulador.js`](simulador.js), num arquivo só, comentado em português.
 
